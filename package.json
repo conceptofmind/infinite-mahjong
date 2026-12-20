@@ -1,15 +1,20 @@
 {
   "name": "infinite-mahjong",
-  "version": "1.0.0",
-  "description": "Free, ad-free, offline Infinite Mahjong Solitaire with guaranteed-solvable procedural boards and standard 144-tile pieces.",
+  "version": "1.1.0",
   "private": true,
+  "type": "module",
+  "description": "Free, ad-free, offline Infinite Mahjong Solitaire with guaranteed-solvable procedural boards and extensible TypeScript templates.",
   "scripts": {
-    "ios:setup": "npx cap add ios && npx @capacitor/assets generate --ios && npx cap sync ios",
-    "ios:sync": "npx cap sync ios",
-    "ios:open": "npx cap open ios",
-    "android:setup": "npx cap add android && npx @capacitor/assets generate --android && npx cap sync android",
-    "android:sync": "npx cap sync android",
-    "android:open": "npx cap open android"
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "ios:setup": "pnpm build && pnpm exec cap add ios && pnpm exec capacitor-assets generate --ios && pnpm exec cap sync ios",
+    "ios:sync": "pnpm build && pnpm exec cap sync ios",
+    "ios:open": "pnpm exec cap open ios",
+    "android:setup": "pnpm build && pnpm exec cap add android && pnpm exec capacitor-assets generate --android && pnpm exec cap sync android",
+    "android:sync": "pnpm build && pnpm exec cap sync android",
+    "android:open": "pnpm exec cap open android"
   },
   "dependencies": {
     "@capacitor/core": "^9.2.0",
@@ -20,6 +25,8 @@
     "@capacitor/android": "^9.2.0",
     "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^9.2.0",
-    "@capacitor/ios": "^9.2.0"
+    "@capacitor/ios": "^9.2.0",
+    "typescript": "^5.8.0",
+    "vite": "^8.4.4"
   }
 }

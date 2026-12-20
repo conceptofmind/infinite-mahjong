@@ -1,0 +1,17 @@
+{
+  "name": "Infinite Mahjong",
+  "short_name": "Infinite Mahjong",
+  "description": "Free, ad-free, offline Infinite Mahjong Solitaire.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f3d2e",
+  "theme_color": "#0f3d2e",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
