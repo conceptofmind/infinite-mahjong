@@ -1,0 +1,25 @@
+{
+  "name": "infinite-mahjong",
+  "version": "1.0.0",
+  "description": "Free, ad-free, offline Infinite Mahjong Solitaire with guaranteed-solvable procedural boards and standard 144-tile pieces.",
+  "private": true,
+  "scripts": {
+    "ios:setup": "npx cap add ios && npx @capacitor/assets generate --ios && npx cap sync ios",
+    "ios:sync": "npx cap sync ios",
+    "ios:open": "npx cap open ios",
+    "android:setup": "npx cap add android && npx @capacitor/assets generate --android && npx cap sync android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/splash-screen": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/ios": "^9.2.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "appId": "io.github.conceptofmind.infinitemahjong",
+  "appName": "Infinite Mahjong",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0f3d2e",
+    "preferredContentMode": "mobile",
+    "allowsLinkPreview": false,
+    "scrollEnabled": false
+  },
+  "android": {
+    "backgroundColor": "#0f3d2e",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 850,
+      "launchAutoHide": true,
+      "backgroundColor": "#0f3d2e",
+      "showSpinner": false
+    },
+    "SystemBars": {
+      "style": "DARK"
+    }
+  }
+}
